@@ -1,0 +1,22 @@
+# Programa: Capacidade de Transporte
+# Descrição: Coleta dados do usuário, valida a capacidade de transporte e mostra o resultado.
+
+# Coleta de dados do usuário
+print("=== Verificador de Capacidade de Transporte ===")
+veiculo = input("Digite o tipo de veículo (carro, van, ônibus): ").strip().lower()
+capacidade = int(input("Digite a capacidade máxima de pessoas do veículo: "))
+pessoas = int(input("Digite a quantidade de pessoas que desejam embarcar: "))
+
+# Estrutura condicional para verificar capacidade
+if pessoas <= capacidade:
+    print(f"✅ O veículo '{veiculo}' pode transportar todas as {pessoas} pessoas.")
+else:
+    excedente = pessoas - capacidade
+    print(f"⚠️ O veículo '{veiculo}' está acima da capacidade!")
+    print(f"Capacidade máxima: {capacidade} pessoas.")
+    print(f"Excedente: {excedente} pessoa(s).")
+
+# Validação adicional (opcional)
+if capacidade <= 0:
+    print("❌ A capacidade informada é inválida. Deve ser maior que zero.")
+# gittiit
